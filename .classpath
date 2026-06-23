@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <classpath>
 	<classpathentry kind="src" path="src"/>
-	<classpathentry kind="lib" path="E:/my projects/BANK_MANAGEMENT_SYSTEM jARFILES/jars_files/jcalendar-tz-1.3.3-4.jar"/>
-	<classpathentry kind="lib" path="E:/my projects/BANK_MANAGEMENT_SYSTEM jARFILES/jars_files/mysql-connector-java-8.0.28.jar"/>
-	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/Zeeshan/Downloads/jcalendar-1.4.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Zeeshan/Downloads/mysql-connector-j-8.1.0.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
